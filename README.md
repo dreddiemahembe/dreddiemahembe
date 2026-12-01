@@ -1,8 +1,8 @@
 # Edmore (Eddie) Mahembe
 
-**Development economist and applied econometrician.** I measure what policy does to growth, trade, jobs and poverty. My tools are panel-data econometrics, structural gravity models and economy-wide (SAM/CGE) models. I share code and data so that others can check and build on the work.
+**Development economist and applied econometrician.** I measure what policy does to growth, trade, jobs, inequality and poverty. My tools are panel-data econometrics, structural gravity models and economy-wide (SAM/CGE) models. I share code and data so that others can check and build on the work.
 
-PhD in Economics (University of South Africa, 2019; Best PhD in Economics) · 15 peer-reviewed articles · 914 citations, h-index 12, i10-index 13 ([Google Scholar](https://scholar.google.com/citations?user=_UwIZEoAAAAJ), 30 November 2026) · based in Stockholm, Sweden
+PhD in Economics (University of South Africa, 2019) · 15 peer-reviewed articles · 914 citations, h-index 12, i10-index 13 ([Google Scholar](https://scholar.google.com/citations?user=_UwIZEoAAAAJ), 30 November 2026) · based in Stockholm, Sweden
 
 ---
 
@@ -10,29 +10,29 @@ PhD in Economics (University of South Africa, 2019; Best PhD in Economics) · 15
 
 I have spent more than two decades between research and policy in Southern Africa. I began as a Treasury economist in Zimbabwe's Ministry of Finance. I then worked in SME banking. Since 2011 I have led [Underhill Corporate Solutions](https://www.underhillsolutions.co.za), a research and evaluation firm in Pretoria that has delivered more than 80 commissioned studies. Clients include UNDP, the World Bank, the ILO and South African government departments.
 
-Alongside that work I publish on foreign aid and poverty, FDI and growth, trade, and unemployment. I am Managing Editor of the *Zimbabwe Journal of Economics* (Wiley) and Deputy President of the Zimbabwe Economics Society. I also examine and supervise postgraduate research.
+Alongside that work, I publish on foreign aid and poverty, FDI and growth, trade, and unemployment. I am Managing Editor of the *Zimbabwe Journal of Economics* and Deputy President of the Zimbabwe Economics Society. I also examine and supervise postgraduate research. Since January 2026, I have been based in Sweden, building a research career in Europe.
 
-## Where I am heading
+## Research programme
 
-I moved to Sweden in 2026. I am building a research career in the Nordic region, and I want my work to be:
+**Poverty by Design.** Why does poverty persist in states governed by the liberation movements that came to power promising to end it? My main programme tests whether incumbents facing a threat to their power deepen deprivation, and whether former liberation movements are best placed to do so.
 
-- **Open and reproducible.** Every new project comes with code, data and documentation, starting with the repositories below.
-- **Methodologically current.** I am adding structural gravity, causal inference and R to a toolkit built on dynamic panels and Stata.
-- **Focused on resilience.** My questions are how economies, food systems and households absorb shocks such as aid cuts, trade disruptions and unemployment regimes, and how policy can help.
+**Shocks and resilience.** How economies and households absorb shocks: the 2025–26 retreat in foreign aid, trade disruptions in food supply, and shifts between unemployment regimes.
 
-I welcome collaboration with researchers and institutes working on development, trade, labour markets and the political economy of Africa.
+**Open by default.** Every project comes with its data, code and documentation, so that others can check it and build on it.
+
+I welcome collaboration with researchers working on the political economy of development, poverty measurement, trade and labour markets.
 
 ## Open projects
 
 | Project | What it does | Tools |
 | --- | --- | --- |
-| [Structural gravity replication](https://github.com/dreddiemahembe/structural-gravity-ppml-replication) | Replicates Yotov et al. (2016), Chapter 1, in Stata and R: PPML with exporter-year, importer-year and pair fixed effects. Reproduces every published coefficient and standard error and explains why default standard errors differ between `ppmlhdfe` and `fixest`. | Stata, R |
+| [Structural gravity replication](https://github.com/dreddiemahembe/structural-gravity-ppml-replication) | Replicates Yotov et al. (2016), Chapter 1, in Stata and R: PPML with exporter-year, importer-year and pair fixed effects. Reproduces every published coefficient and standard error and explains why default standard errors differ between ppmlhdfe and fixest. | Stata, R |
 | [South Africa SAM Explorer](https://dreddiemahembe.github.io/South-Africa-SAM-explorer/) | Interactive comparison of South Africa's 2015 and 2019 Social Accounting Matrices, with multipliers, linkages and demand-shock scenarios, in the browser. | HTML |
 | [De facto central bank autonomy index (DFCA)](https://github.com/dreddiemahembe/De-Facto-Central-Bank-Autonomy-Index-DFCA-) | Specification, diagnostics and validation for a new de facto index of central bank autonomy, built for a study of party dominance in Africa's liberation-movement states. | R |
 
 ## Research
 
-**Fields:** development economics (poverty, foreign aid) · international economics (trade, FDI, regional integration) · labour economics (unemployment, skills) · policy evaluation · political economy of institutions
+**Fields:** development economics (poverty, foreign aid) · political economy of institutions · international economics (trade, FDI, regional integration) · labour economics (unemployment, skills) · policy evaluation
 
 **Selected publications**
 
